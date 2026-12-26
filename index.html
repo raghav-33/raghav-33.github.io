@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raghav Devgan | AI/ML Engineer</title>
+<meta name="claude:search" content="Personal portfolio website of Raghav Devgan, an AI/ML engineer. Dark navy page with a very large name, a Production Results row of headline metrics, internship experience at Infosys Springboard and Microsoft, three live projects led by their evaluation scores with GitHub links, education, achievements, certifications and contact details. Also called a developer portfolio or resume site.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Layout: white page, oversized two-line name beside an arched photo, a ruled strip of four headline numbers, then experience, projects led by their scores, skills, education, achievements, certifications and a solid red contact block. */
+:root{
+  --bg:#0A0F1E;--fg:#E8ECF8;--soft:#C9D2EA;--muted:#9AA7C7;--wash:#101731;--line:#1E2848;--ink-line:#3A4670;
+  --accent:#9D8CFF;--accent-dark:#B4A8FF;--on-accent:#120C33;--amber:#FFB454;--on-amber:#1A1204;
+  --display:'Bricolage Grotesque',system-ui,sans-serif;--body:'Figtree',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6}
+a{color:var(--accent)}
+a:hover{color:var(--fg)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(clamp(16px,5vw,64px),env(safe-area-inset-left,0px));padding-right:max(clamp(16px,5vw,64px),env(safe-area-inset-right,0px))}
+.btn{display:inline-block;text-decoration:none;font-weight:600;border-radius:4px;padding:15px 26px;font-size:16px;font-family:inherit;cursor:pointer}
+.btn-red{background:var(--accent);color:var(--on-accent)}
+.btn-red:hover{background:var(--accent-dark);color:var(--on-accent)}
+.btn-ink{background:var(--amber);color:var(--on-amber)}
+.btn-ink:hover{background:#FFC47A;color:var(--on-amber)}
+.btn-line{border:2px solid #4A5780;color:var(--fg);padding:13px 24px}
+.btn-line:hover{background:var(--fg);color:var(--bg)}
+.btn-sm{padding:11px 20px;font-size:15px}
+.btn-sm.btn-line{padding:9px 18px}
+nav.top{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding-block:16px}
+.logo{font-family:var(--display);font-weight:800;font-size:24px;color:var(--fg);text-decoration:none;letter-spacing:-.02em}
+.links{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;font-weight:500}
+.links a.plain{color:var(--fg);text-decoration:none;padding:10px 0}
+.links a.plain:hover{color:var(--accent)}
+.hero{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start;padding-block:54px 32px}
+.hero-copy{flex:1 1 520px;min-width:0}
+h1{margin:0;font-weight:600;font-size:clamp(44px,7vw,88px);line-height:1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.hero h1{position:relative;top:-2px;padding-block:.06em .16em;margin-block:-.06em -.16em;background:linear-gradient(100deg,#E8ECF8 0%,#E8ECF8 38%,#9D8CFF 44%,#FFFFFF 50%,#FFB454 56%,#E8ECF8 62%,#E8ECF8 100%);background-size:250% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 22px rgba(157,140,255,.28));animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%{background-position:100% 0}55%{background-position:0 0}100%{background-position:0 0}}
+.lede{margin:32px 0 0;font-size:clamp(20px,2.4vw,24px);line-height:1.4;max-width:30ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.photo-col{flex:0 1 420px;min-width:240px;width:100%;max-width:440px;margin:0 auto;padding:0 18px 18px 0}
+.photo{position:relative}
+.photo::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:3px solid var(--accent);border-radius:28px}
+.photo img{position:relative;display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;border-radius:28px;background:var(--wash);box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.sub{margin:16px 0 0;color:var(--muted);max-width:52ch}
+.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border-top:4px solid var(--ink-line)}
+.num{padding:28px 24px;border-left:1px solid var(--line)}
+.num:first-child{padding-left:0;border-left:0}
+.num b{display:block;font-family:var(--display);font-weight:600;font-size:clamp(36px,3.8vw,48px);line-height:1.15;font-variant-numeric:tabular-nums}
+.num span{display:block;margin-top:6px;color:var(--soft)}
+section{padding-top:96px}
+h2.sec{margin:0 0 40px;font-weight:800;font-size:clamp(40px,6vw,56px);line-height:1;letter-spacing:-.03em}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.project{border:2px solid var(--ink-line);display:flex;flex-direction:column;min-width:0}
+.p-score{padding:28px 28px 20px;border-bottom:2px solid var(--ink-line);background:var(--wash)}
+.p-score b{display:block;font-family:var(--display);font-weight:800;font-size:clamp(56px,7vw,76px);line-height:1;color:var(--amber);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.p-score span{display:block;margin-top:4px;color:var(--soft)}
+.p-body{padding:24px 28px 28px;display:flex;flex-direction:column;flex:1;min-width:0}
+.p-body h3{margin:0;font-weight:800;font-size:26px;line-height:1.15}
+.p-body p{margin:10px 0 0;color:var(--soft);flex:1}
+.p-tech{margin-top:14px;color:var(--muted);font-size:15px}
+.p-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.jobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.job{background:var(--wash);padding:32px;min-width:0}
+.badge{width:84px;height:84px;background:#1B2547;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--display);font-weight:800;font-size:16px;line-height:1.15}
+.job h3{margin:20px 0 0;font-weight:800;font-size:26px;line-height:1.15}
+.when{color:var(--muted);margin-top:4px}
+.job ul{margin:16px 0 0;padding-left:20px}
+.job li+li{margin-top:8px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 48px}
+.sk{border-top:2px solid var(--ink-line);padding-top:14px;min-width:0}
+.sk h3{margin:0 0 12px;font-weight:800;font-size:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;padding:6px 12px;border:1px solid var(--ink-line);border-radius:4px;font-size:15px;line-height:1.3;transition:background .15s ease,color .15s ease}
+.chip:hover{background:var(--fg);color:var(--bg)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.edu-card{border:2px solid var(--ink-line);padding:32px;min-width:0}
+.edu-card h3{margin:0;font-weight:800;font-size:clamp(22px,2.6vw,26px);line-height:1.2}
+.edu-card .deg{margin-top:8px;color:var(--soft)}
+.edu-card .yrs{margin-top:4px;color:var(--muted)}
+.cgpa{margin-top:20px;display:flex;align-items:baseline;gap:10px}
+.cgpa b{font-family:var(--display);font-weight:800;font-size:56px;line-height:1;color:var(--amber);font-variant-numeric:tabular-nums}
+.cgpa span{color:var(--muted)}
+.edu-card ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.edu-card li small{display:block;color:var(--muted);font-size:15px}
+#contact{margin-top:96px}
+.contact{background:var(--accent);color:var(--on-accent);padding:clamp(28px,5vw,64px)}
+.contact h2{margin:0;font-weight:800;font-size:clamp(48px,8vw,104px);line-height:.92;letter-spacing:-.04em}
+.contact-grid{display:flex;flex-wrap:wrap;gap:28px 56px;margin-top:40px}
+.c-label{font-size:15px}
+.c-value{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;font-size:clamp(18px,2.2vw,22px);font-weight:600}
+.c-value a{color:var(--on-accent)}
+.c-value a:hover{color:#000}
+.copy{background:transparent;border:2px solid var(--on-accent);color:var(--on-accent);border-radius:4px;padding:3px 12px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.copy:hover{background:var(--on-accent);color:var(--accent)}
+.foot{padding-block:28px;color:var(--muted);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:560px){.num{padding:20px 0;border-left:0;border-top:1px solid var(--line)}.num:first-child{border-top:0}.job,.edu-card{padding:24px}.p-score,.p-body{padding-left:22px;padding-right:22px}}
+.orbit-wrap{display:flex;justify-content:center;margin-bottom:64px}
+.orbit{--size:min(560px,calc(100vw - 32px));position:relative;width:var(--size);height:var(--size)}
+.track{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:1px dashed #3A4670;border-radius:50%}
+.track.o{width:calc(var(--size)*.76);height:calc(var(--size)*.76)}
+.track.i{width:calc(var(--size)*.44);height:calc(var(--size)*.44)}
+.core{position:absolute;left:50%;top:50%;width:calc(var(--size)*.17);height:calc(var(--size)*.17);transform:translate(-50%,-50%);border-radius:50%;background:var(--accent);color:var(--on-accent);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px var(--bg),0 0 0 10px var(--accent)}
+.core svg{width:52%;height:52%}
+.ring{position:absolute;inset:0;animation:spin var(--t) linear infinite}
+.ring.out{--r:calc(var(--size)*.38);--t:56s}
+.ring.inn{--r:calc(var(--size)*.22);--t:36s;animation-direction:reverse}
+.item{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--a)) translateX(var(--r))}
+.item span{position:absolute;left:0;top:0;white-space:nowrap;padding:6px 12px;border:1px solid var(--ink-line);border-radius:4px;background:#0D1328;font-size:clamp(12px,2.3vw,15px);font-weight:500;line-height:1.2;transform:translate(-50%,-50%) rotate(calc(-1*var(--a)));animation:unspin var(--t) linear infinite}
+.ring.inn .item span{animation-direction:reverse;border-color:var(--accent);color:#B7ABFF}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes unspin{from{transform:translate(-50%,-50%) rotate(calc(-1*var(--a)))}to{transform:translate(-50%,-50%) rotate(calc(-1*var(--a) - 360deg))}}
+.orbit:hover .ring,.orbit:hover .item span{animation-play-state:paused}
+#results h2{font-weight:600;font-size:clamp(30px,4vw,42px);margin-bottom:28px;line-height:1.2}
+.shimmer{width:fit-content;max-width:100%;background:linear-gradient(90deg,#9D8CFF,#5EE7DF,#FFB454,#FF8FB1,#9D8CFF) 0 0/220px 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:flow 3s linear infinite}
+#results{padding-top:24px}
+@keyframes flow{to{background-position:220px 0}}
+@media (forced-colors: active){.shimmer{-webkit-text-fill-color:CanvasText;background:none}}
+@media (prefers-reduced-motion: reduce){.shimmer{animation:none}.hero h1{animation:none}.chip{transition:none}html{scroll-behavior:auto}.ring,.item span{animation:none}}
+.sum-title{margin:24px 0 0;font-size:20px;font-weight:600;color:var(--accent)}
+.sum-title+.sub{margin-top:8px;max-width:65ch}
+.p-points{margin:14px 0 18px;padding-left:18px;color:var(--soft);font-size:15px}
+.p-points li+li{margin-top:8px}
+.projects{grid-template-columns:1fr}
+.project{flex-direction:row}
+.project .p-score{flex:0 0 240px;border-bottom:0;border-right:2px solid var(--ink-line)}
+.project .p-body{flex:1;min-width:0}
+@media (max-width:720px){.project{flex-direction:column}.project .p-score{flex:none;border-right:0;border-bottom:2px solid var(--ink-line)}}
+nav.top{position:sticky;top:10px;z-index:20;margin-top:12px;padding:8px 24px;border:1px solid var(--ink-line);border-radius:28px;background:rgba(16,23,49,.88);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+section{scroll-margin-top:100px}
+header.hero{margin-top:24px;padding-inline:clamp(20px,4vw,48px);padding-bottom:56px;border:1px solid var(--line);border-radius:32px;background:radial-gradient(circle at 0 0,rgba(157,140,255,.22),transparent 45%),radial-gradient(circle at 100% 100%,rgba(94,231,223,.16),transparent 45%),radial-gradient(circle at 85% 0,rgba(255,180,84,.12),transparent 35%)}
+header.hero .btn{border-radius:999px;transition:transform .2s ease,box-shadow .2s ease}
+header.hero .btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(157,140,255,.4)}
+header.hero .photo::before{animation:glow 6s linear infinite}
+@keyframes glow{0%,100%{border-color:#9D8CFF;box-shadow:0 0 30px rgba(157,140,255,.45)}33%{border-color:#5EE7DF;box-shadow:0 0 30px rgba(94,231,223,.4)}66%{border-color:#FFB454;box-shadow:0 0 30px rgba(255,180,84,.4)}}
+@media (max-width:900px){nav.top{position:static}}
+@media (prefers-reduced-motion:reduce){header.hero .photo::before{animation:none}header.hero .btn{transition:none}}
+@media (min-width:821px){header.hero{flex-wrap:nowrap;gap:56px}header.hero .hero-copy{flex:1 1 0}header.hero .photo-col{flex:0 0 min(36%,370px);min-width:0;margin:0}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<nav class="top" aria-label="Main">
+<a class="logo" href="#top">RD</a>
+<div class="links">
+<a class="plain" href="#results">Results</a>
+<a class="plain" href="#experience">Experience</a>
+<a class="plain" href="#projects">Projects</a>
+<a class="plain" href="#skills">Skills</a>
+<a class="plain" href="#education">Education</a>
+<a class="plain" href="#achievements">Achievements</a>
+<a class="plain" href="#certifications">Certifications</a>
+<a class="plain" href="#contact">Contact</a>
+<a class="btn btn-ink btn-sm" href="Raghav_Devgan_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+</div>
+</nav>
+
+<header class="hero" id="top">
+<div class="hero-copy">
+<h1>Raghav<br>Devgan</h1>
+<h2 class="sum-title">Professional Summary</h2>
+<p class="sub">Final-year B.Tech student in Artificial Intelligence and Data Science seeking AI/ML internships and entry-level roles. Builds and deploys Data Science and LLM applications in Python using RAG, LangChain, LangGraph and FastAPI, with project work in multi-agent workflows, hybrid retrieval and LLM evaluation. Internship and trainee experience in generative AI and machine learning.</p>
+<div class="cta-row">
+<a class="btn btn-red" href="Raghav_Devgan_Resume.pdf" target="_blank" rel="noopener">Open my resume</a>
+<a class="btn btn-line" href="#projects">Try the live demos</a>
+</div>
+</div>
+<div class="photo-col">
+<div class="photo">
+<img src="raghav.jpg" alt="Portrait of Raghav Devgan">
+</div>
+</div>
+</header>
+
+<section id="results" aria-labelledby="results-title">
+<h2 class="sec" id="results-title">Production Results</h2>
+<div class="numbers" role="list">
+<div class="num" role="listitem"><b class="shimmer">94.7%</b><span>accuracy on a customer churn model at Microsoft</span></div>
+<div class="num" role="listitem"><b class="shimmer">0.96</b><span>context precision on MeetTube retrieval</span></div>
+<div class="num" role="listitem"><b class="shimmer">3.23s</b><span>median response time for an Interviora interview turn</span></div>
+<div class="num" role="listitem"><b class="shimmer">3</b><span>live projects with public code</span></div>
+<div class="num" role="listitem"><b class="shimmer">331</b><span>git contributions on GitHub in 2026</span></div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="sec">Experience</h2>
+<div class="jobs">
+<div class="job">
+<div class="badge" aria-hidden="true">Infosys</div>
+<h3>AI Engineer Intern, Infosys Springboard</h3>
+<div class="when">Remote, Aug 2025 to Nov 2025</div>
+<ul>
+<li>Built a RAG content optimization system that retrieves high-performing past social posts with semantic search and metadata filters.</li>
+<li>Added hybrid retrieval and reranking to generate several tweet variations per launch for A/B testing.</li>
+</ul>
+</div>
+<div class="job">
+<div class="badge" aria-hidden="true">Microsoft</div>
+<h3>Data Science Trainee, Microsoft</h3>
+<div class="when">Remote, May 2025 to Jul 2025</div>
+<ul>
+<li>Trained a Random Forest churn model with 94.7% accuracy and a 95% F1 score.</li>
+<li>Built the EDA and preprocessing pipeline, and fixed severe class imbalance with SMOTEENN.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="sec">Projects</h2>
+<div class="projects">
+
+<article class="project">
+<div class="p-score"><b>0.96</b><span>AI coach quality score</span></div>
+<div class="p-body">
+<h3>Interviora</h3>
+<ul class="p-points">
+<li>Built a full-stack agentic AI interview platform using LangGraph, FastAPI, and React to analyze job descriptions, generate interview questions, conduct voice-based interviews, and deliver structured AI feedback.</li>
+<li>Engineered a multi-agent LLM workflow with Pydantic structured outputs for schema-validated JD analysis, interview question generation, and feedback evaluation, improving production reliability over brittle JSON parsing.</li>
+<li>Built a LangSmith LLM-as-a-Judge pipeline (0.96 Coach Quality, 0.97 Verdict Accuracy, 1.00 Tone) and achieved 3.23s P50 and 7.60s P99 latency.</li>
+</ul>
+<div class="p-tech">Python, FastAPI, LangGraph, React, Groq, LangSmith</div>
+<div class="p-links">
+<a class="btn btn-ink btn-sm" href="https://interviora-project-1.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+<a class="btn btn-line btn-sm" href="https://github.com/raghav-33/Interviora-Project" target="_blank" rel="noopener">GitHub repo</a>
+</div>
+</div>
+</article>
+
+<article class="project">
+<div class="p-score"><b>4.4/5</b><span>itinerary quality score</span></div>
+<div class="p-body">
+<h3>Trip Planning Agentic System</h3>
+<ul class="p-points">
+<li>Built a LangGraph supervisor-worker system that turns a plain-English request into a draft itinerary using Flight, Hotel, Weather, Budget and Itinerary agents.</li>
+<li>Integrated AviationStack, OpenWeather and Tavily through the Model Context Protocol (MCP); added human-in-the-loop approval with PostgreSQL checkpointing to pause and resume runs.</li>
+<li>Evaluated with LangSmith: 8.3s P50 and 69.9s P99 latency and scored 4.4/5 for itinerary generation and 4.37/5 for flight routing.</li>
+</ul>
+<div class="p-tech">Python, LangGraph, MCP, PostgreSQL, Streamlit, Groq</div>
+<div class="p-links">
+<a class="btn btn-ink btn-sm" href="https://trip-planning-multi-agentic-ai-system.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+<a class="btn btn-line btn-sm" href="https://github.com/raghav-33/Trip_Planning_Multi_Agentic-AI_System" target="_blank" rel="noopener">GitHub repo</a>
+</div>
+</div>
+</article>
+
+<article class="project">
+<div class="p-score"><b>0.96</b><span>context precision</span></div>
+<div class="p-body">
+<h3>MeetTube Intelligence</h3>
+<ul class="p-points">
+<li>Built and deployed an app that answers questions on YouTube videos and meeting recordings using hybrid RAG (ChromaDB vector search and BM25) and a LangGraph workflow with SQLite persistence.</li>
+<li>Designed a three-step fallback (YouTube captions, Supadata API, yt-dlp audio) to handle YouTube blocking cloud server IPs; processed audio into 16 kHz mono chunks for Groq Whisper transcription.</li>
+<li>Evaluated retrieval and answer quality with RAGAS, achieving 0.96 Context Precision, 0.92 Context Recall, 0.93 Faithfulness, 0.94 Answer Relevancy and 6.65s P50 transcription latency.</li>
+</ul>
+<div class="p-tech">Python, LangGraph, ChromaDB, Whisper, FlashRank, RAGAS</div>
+<div class="p-links">
+<a class="btn btn-ink btn-sm" href="https://meettube-intelligence.onrender.com/" target="_blank" rel="noopener">Live demo</a>
+<a class="btn btn-line btn-sm" href="https://github.com/raghav-33/MeetTube-_Intelligence" target="_blank" rel="noopener">GitHub repo</a>
+</div>
+</div>
+</article>
+
+</div>
+</section>
+
+<section id="skills">
+<h2 class="sec">Skills</h2>
+<div class="orbit-wrap" aria-hidden="true"><div class="orbit">
+<div class="track o"></div><div class="track i"></div>
+<div class="ring out">
+<div class="item" style="--a:0deg"><span>LangGraph</span></div>
+<div class="item" style="--a:45deg"><span>LangChain</span></div>
+<div class="item" style="--a:90deg"><span>FastAPI</span></div>
+<div class="item" style="--a:135deg"><span>PostgreSQL</span></div>
+<div class="item" style="--a:180deg"><span>Docker</span></div>
+<div class="item" style="--a:225deg"><span>TensorFlow</span></div>
+<div class="item" style="--a:270deg"><span>Streamlit</span></div>
+<div class="item" style="--a:315deg"><span>AWS</span></div>
+</div>
+<div class="ring inn">
+<div class="item" style="--a:36deg"><span>LLMs</span></div>
+<div class="item" style="--a:108deg"><span>RAG</span></div>
+<div class="item" style="--a:180deg"><span>MCP</span></div>
+<div class="item" style="--a:252deg"><span>Python</span></div>
+<div class="item" style="--a:324deg"><span>Whisper</span></div>
+</div>
+<div class="core"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"></rect><rect x="9.5" y="9.5" width="5" height="5"></rect><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"></path></svg></div>
+</div></div>
+<div class="skills">
+<div class="sk">
+<h3>Generative AI and agents</h3>
+<div class="chips"><span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">LangChain</span><span class="chip">LangGraph</span><span class="chip">LangSmith</span><span class="chip">Hugging Face</span><span class="chip">Transformers</span><span class="chip">Fine-tuning</span><span class="chip">MCP</span><span class="chip">Prompt engineering</span><span class="chip">LLM evaluation</span><span class="chip">RAG evaluation</span><span class="chip">RAGAS</span><span class="chip">Reranking</span><span class="chip">Whisper</span></div>
+</div>
+<div class="sk">
+<h3>Machine learning and data</h3>
+<div class="chips"><span class="chip">Python</span><span class="chip">R</span><span class="chip">SQL</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">EDA</span></div>
+</div>
+<div class="sk">
+<h3>Backend and data stores</h3>
+<div class="chips"><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">REST APIs</span><span class="chip">PostgreSQL</span><span class="chip">SQLite</span><span class="chip">Vector databases</span></div>
+</div>
+<div class="sk">
+<h3>Tools and cloud</h3>
+<div class="chips"><span class="chip">Docker</span><span class="chip">AWS</span><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Render</span></div>
+</div>
+</div>
+</section>
+
+<section id="education">
+<h2 class="sec">Education</h2>
+<div class="edu">
+<div class="edu-card">
+<h3>CT Institute of Technology and Research, Jalandhar</h3>
+<div class="deg">Bachelor of Technology (B.Tech.) in Artificial Intelligence and Data Science</div>
+<div class="yrs">Aug 2023 to May 2027</div>
+<div class="cgpa"><b>8.55</b><span>CGPA out of 10</span></div>
+</div>
+<div class="edu-card">
+<h3>Kendriya Vidyalaya</h3>
+<div class="deg">Class 12th</div>
+<div class="yrs">1st position</div>
+<div class="cgpa"><b>91%</b></div>
+</div>
+<div class="edu-card">
+<h3>Kendriya Vidyalaya</h3>
+<div class="deg">Class 10th</div>
+<div class="yrs">1st position</div>
+<div class="cgpa"><b>94%</b></div>
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<h2 class="sec">Achievements</h2>
+<div class="edu-card">
+<ul>
+<li>Hackathon winner, 2nd position<small>GNA University</small></li>
+<li>Top 50 team<small>Amazon ML Summer School 2026</small></li>
+<li>NCC A Certificate holder<small>National Cadet Corps</small></li>
+<li>Conducted and managed an induction programme</li>
+</ul>
+</div>
+</section>
+
+<section id="certifications">
+<h2 class="sec">Certifications</h2>
+<div class="edu-card">
+<ul>
+<li>LangGraph Essentials<small>LangChain Academy</small></li>
+<li>LangChain Essentials<small>LangChain Academy</small></li>
+<li>Artificial Intelligence Primer<small>Infosys Springboard</small></li>
+<li>Complete Data Science, Machine Learning, Deep Learning and NLP<small>Udemy, Krish Naik</small></li>
+<li>Python for Data Science<small>IBM</small></li>
+</ul>
+</div>
+</section>
+
+</div>
+
+<div class="wrap" id="contact">
+<div class="contact">
+<h2>Let's talk.</h2>
+<div class="contact-grid">
+<div>
+<div class="c-label">Email</div>
+<div class="c-value"><a id="emailText" href="mailto:raghavdevgan333@gmail.com">raghavdevgan333@gmail.com</a><button class="copy" type="button" data-copy="raghavdevgan333@gmail.com" data-target="emailText">Copy</button></div>
+</div>
+<div>
+<div class="c-label">Phone</div>
+<div class="c-value"><a id="phoneText" href="tel:+917696460393">+91 76964 60393</a><button class="copy" type="button" data-copy="+91 76964 60393" data-target="phoneText">Copy</button></div>
+</div>
+<div>
+<div class="c-label">Profiles</div>
+<div class="c-value"><a href="https://www.linkedin.com/in/raghavdevgan032/" target="_blank" rel="noopener">LinkedIn</a><span style="font-weight:400">and</span><a href="https://github.com/raghav-33" target="_blank" rel="noopener">GitHub</a></div>
+</div>
+<div>
+<div class="c-label">Resume</div>
+<div class="c-value"><a href="Raghav_Devgan_Resume.pdf" target="_blank" rel="noopener">Open PDF</a></div>
+</div>
+</div>
+</div>
+<div class="foot"><span>Raghav Devgan, Jalandhar, India</span></div>
+</div>
+
+<script>
+document.querySelectorAll('[data-copy]').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var text = btn.getAttribute('data-copy');
+    var original = btn.textContent;
+    function flash(msg){ btn.textContent = msg; setTimeout(function(){ btn.textContent = original; }, 1600); }
+    function selectText(){
+      var el = document.getElementById(btn.getAttribute('data-target'));
+      var range = document.createRange(); range.selectNodeContents(el);
+      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      flash('Selected');
+    }
+    try {
+      navigator.clipboard.writeText(text).then(function(){ flash('Copied'); }, selectText);
+    } catch (e) { selectText(); }
+  });
+});
+</script>
+
+</body>
+</html>
